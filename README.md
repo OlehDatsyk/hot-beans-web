@@ -208,4 +208,5 @@ https://github.com/YOUR-USERNAME
 
 ## 📄 License
 
-This project was created for educational purposes as part of a college assignment.
+Created as part of a college assignment. Released under the [MIT License](LICENSE). Copyright (c) 2026 Oleh Datsyk.
+
